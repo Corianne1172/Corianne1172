@@ -21,7 +21,7 @@ I build intelligent systems and full-stack applications, from attention models a
 
 ### Selected Projects
 
-- **[AI Career Navigator](https://github.com/Corianne1172/ai-career-navigator)** – Resume-to-job matching tool with ESCO-based skill extraction, semantic matching, weighted scoring, and LLM-generated gap analysis and interview prep. [Live demo](LIVE_DEMO_URL)
+- **[AI Career Navigator](https://github.com/Corianne1172/ai-career-navigator)** – Resume-to-job matching tool with ESCO-based skill extraction, semantic matching, weighted scoring, and LLM-generated gap analysis and interview prep. [Live demo](https://ai-career-navigator-djx7gzrrwru9rrc833mmzt.streamlit.app)
 - **[CTA Intelligent Transit Assistant](https://github.com/Corianne1172/cta-ai-assistant)** – Team project: self-attention model predicting Chicago L delays (2.31-min MAE), with a Streamlit app and Claude-generated explanations.
 - **[Threat Group Link Prediction](https://github.com/Corianne1172/attack-link-prediction)** – Link prediction on the MITRE ATT&CK graph; compared 9 methods, 0.898 AUC on a random split.
 - **[SOC Home Lab](https://github.com/Corianne1172/cyberwatch-soc)** – pfSense + Wazuh + Sysmon lab with custom detection rules; recall 4/6 → 6/6 at 0% false positives.
