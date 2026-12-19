@@ -1,6 +1,6 @@
 ## Hi, I'm Otioh Corianne Konan 👋
 
-**AI & Software Developer | Python · Java · LLMs · Agentic Systems | Security-minded**
+**AI & Software Developer | Python · Java · LLMs · Agentic Systems | Security-minded**<br>
 Artificial Intelligence Major · Cyber Defense Minor · Illinois Tech, May 2027
 
 I build intelligent systems and full-stack applications, from attention models and LLM pipelines to backend APIs and security tooling. I care about making things that are both technically rigorous and actually useful.
@@ -9,12 +9,12 @@ I build intelligent systems and full-stack applications, from attention models a
 
 ### Skills & Technologies
 
-**Languages:** Java · Python · JavaScript · SQL · Haskell
-**AI / ML:** PyTorch · HuggingFace (PEFT/transformers) · sentence-transformers · LangChain · OpenAI API · Claude API · NumPy · Pandas · scikit-learn · gensim
-**Web / Backend:** FastAPI · Flask · React · REST APIs · Node.js · Express · SQLAlchemy · Docker
-**Web / UI:** HTML · CSS · Bootstrap · React
-**Databases:** PostgreSQL · SQL Server
-**Security:** Wazuh · pfSense · Sysmon · Kali Linux · Burp Suite
+**Languages:** Java · Python · JavaScript · SQL · Haskell<br>
+**AI / ML:** PyTorch · HuggingFace (PEFT/transformers) · sentence-transformers · LangChain · OpenAI API · Claude API · NumPy · Pandas · scikit-learn · gensim<br>
+**Web / Backend:** FastAPI · Flask · React · REST APIs · Node.js · Express · SQLAlchemy · Docker<br>
+**Web / UI:** HTML · CSS · Bootstrap · React<br>
+**Databases:** PostgreSQL · SQL Server<br>
+**Security:** Wazuh · pfSense · Sysmon · Kali Linux · Burp Suite<br>
 **Tools:** Git · GitHub · Streamlit · Google Colab · VS Code · Linux
 
 ---
